@@ -59,7 +59,44 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
     .hero-proof{margin:17px auto 0!important;font-size:11px!important;color:#8fa8ca!important;letter-spacing:.04em}
-    .floating-tools{position:fixed;right:20px;bottom:20px;z-index:60;display:grid;gap:10px;justify-items:end}.float-btn{width:58px;height:58px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 34px rgba(0,0,0,.38);cursor:pointeroverflow:hidden;background:#102b4b;border:1px solid rgba(22,200,245,.65)overflow:hidden;background:#102b4b;border:1px solid rgba(22,200,245,.65)}.float-wa img{width:100%;height:100%;padding:5px;object-fit:contain;border-radius:50%}.float-wa img{width:100%;height:100%;padding:5px;object-fit:contain;border-radius:50%}.float-wa{background:#18c86b;color:#fff}.assistant-panel{position:fixed;right:20px;bottom:158px;width:min(340px,calc(100vw - 32px));z-index:61;background:#0b1d3c;border:1px solid rgba(22,200,245,.38);border-radius:18px;box-shadow:0 22px 70px #0009;padding:18px;display:none;color:#f5f8ff}.assistant-panel.open{display:block}.assistant-panel h3{margin:0 0 5px;font-size:17px}.assistant-panel p{font-size:12px;color:#afc0d9;margin:0 0 12px}.assistant-answer{min-height:62px;padding:12px;border-radius:12px;background:#10294b;color:#d6e5f8;font-size:12px;margin:10px 0}.assistant-actions{display:grid;gap:7px}.assistant-actions button,.assistant-actions a{padding:9px 11px;border-radius:10px;text-align:left;background:#132f50;border:1px solid #294b6d;color:#dff7ff;font-size:12px;cursor:pointer}.assistant-actions .wa-direct{background:#18a85e;color:white;text-align:center;font-weight:800}.assistant-close{float:right;border:0;background:transparent;color:#9eb4d0;font-size:20px;cursor:pointer}@media(max-width:480px){.floating-tools{right:13px;bottom:14px}.float-btn{width:52px;height:52px}.assistant-panel{right:12px;bottom:137px}}
+
+/* Floating brand launcher + friendly assistant refresh */
+.floating-tools{position:fixed;right:22px;bottom:22px;z-index:80}
+.float-btn{width:66px;height:66px;padding:0;border:0!important;border-radius:50%;display:grid;place-items:center;overflow:hidden;background:transparent!important;box-shadow:0 10px 30px rgba(0,0,0,.34),0 0 26px rgba(22,200,245,.18);cursor:pointer;animation:brandFloat 3.8s ease-in-out infinite;transition:transform .25s,filter .25s}
+.float-btn:hover{transform:translateY(-4px) scale(1.04);filter:drop-shadow(0 0 12px rgba(22,200,245,.3))}
+.float-wa{background:transparent!important;color:inherit}
+.float-wa img{display:block;width:100%;height:100%;padding:0;object-fit:contain;border-radius:50%;filter:drop-shadow(0 5px 12px rgba(0,0,0,.25))}
+@keyframes brandFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.assistant-menu,.assistant-panel{border:1px solid rgba(64,194,231,.28)!important;background:linear-gradient(155deg,#102b4c,#08172f 80%)!important;backdrop-filter:blur(18px);box-shadow:0 24px 80px rgba(0,0,0,.48)!important}
+.assistant-menu{right:22px;bottom:101px;width:min(320px,calc(100vw - 28px));padding:18px!important;border-radius:20px!important}
+.assistant-menu h3{font-size:16px!important;letter-spacing:-.02em}
+.assistant-menu p{line-height:1.55}
+.assistant-menu button,.assistant-menu a,.assistant-questions button{border:1px solid rgba(124,174,211,.18)!important;background:rgba(25,57,88,.82)!important;border-radius:12px!important;padding:12px 13px!important;transition:background .2s,border-color .2s,transform .2s}
+.assistant-menu button:hover,.assistant-menu a:hover,.assistant-questions button:hover{background:rgba(22,104,143,.38)!important;border-color:rgba(22,200,245,.48)!important;transform:translateY(-1px)}
+.assistant-menu .menu-wa{background:linear-gradient(100deg,#087fe8,#0a9ed0)!important;color:#fff!important;text-align:center!important;border:0!important}
+.assistant-panel{right:22px;bottom:102px;width:min(380px,calc(100vw - 28px));max-height:min( min(690px, calc(100dvh - 125px)), 720px);overflow:auto;padding:20px!important;border-radius:22px!important}
+.assistant-panel.open{display:block}
+.assistant-panel h3{font-size:18px!important;padding-right:28px}
+.assistant-panel .assistant-subtitle{font-size:12px;color:#a9bfd8;line-height:1.55;margin:0 0 14px}
+.assistant-welcome{display:flex;gap:11px;align-items:center;padding:12px;border-radius:14px;background:rgba(30,74,105,.42);margin:12px 0}
+.assistant-welcome img{width:40px;height:40px;object-fit:contain;flex:0 0 40px}
+.assistant-welcome strong{display:block;font-size:12px;color:#eaf8ff}
+.assistant-welcome span{display:block;font-size:10px;color:#a9bfd8}
+.assistant-search{width:100%;padding:11px 12px;margin:4px 0 10px;border:1px solid rgba(124,174,211,.25);border-radius:11px;background:#071a33;color:#f4f8ff;font:inherit;font-size:12px;outline:none}
+.assistant-search:focus{border-color:#32c9e8;box-shadow:0 0 0 3px rgba(50,201,232,.1)}
+.assistant-questions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.assistant-questions button{margin:0!important;min-height:55px;text-align:left!important;font-size:11px!important;line-height:1.4}
+.assistant-answer{min-height:74px;padding:14px!important;border:1px solid rgba(93,157,193,.14);border-radius:14px!important;background:rgba(4,17,36,.7)!important;color:#d9e9f7!important;font-size:12px!important;line-height:1.65;margin:12px 0!important;white-space:pre-line}
+.assistant-answer strong{color:#b7f34a}
+.assistant-panel .assistant-cta{display:flex;gap:8px;flex-wrap:wrap}
+.assistant-panel .assistant-cta a,.assistant-panel .assistant-cta button{flex:1;text-align:center;padding:11px;border-radius:11px;font-size:11px;font-weight:800}
+.assistant-panel .assistant-cta .menu-wa{background:linear-gradient(100deg,#087fe8,#0a9ed0);color:white}
+.assistant-reset{background:transparent;border:1px solid rgba(124,174,211,.22);color:#c3d7e9}
+.assistant-disclaimer{font-size:10px!important;color:#809ab6!important;margin:12px 0 0!important}
+.assistant-close{font-size:24px!important;line-height:1;padding:2px 5px}
+@media(max-width:480px){.floating-tools{right:14px;bottom:15px}.float-btn{width:58px;height:58px}.assistant-menu{right:14px;bottom:84px;width:min(320px,calc(100vw - 28px))}.assistant-panel{right:14px;bottom:84px;width:calc(100vw - 28px);max-height:calc(100dvh - 110px);padding:16px!important}.assistant-questions{grid-template-columns:1fr 1fr}.assistant-questions button{min-height:51px}}
+@media(prefers-reduced-motion:reduce){.float-btn{animation:none!important;transition:none!important}}
+
 
     .faq-list{max-width:850px;margin:34px auto 0;border-top:1px solid var(--line)}.faq-list details{border-bottom:1px solid var(--line);padding:17px 4px}.faq-list summary{cursor:pointer;font-weight:700;color:#eaf3ff;font-size:14px}.faq-list details p{color:var(--muted);font-size:13px;margin:10px 0 0;max-width:760px}.faq-list summary::marker{color:var(--lime)}
   
@@ -111,8 +148,8 @@
           <div class="container hero-layout"><div class="hero-copy">
             <div class="eyebrow"><img class="hero-brand-logo" src="logo.webp" alt="Logo Ganas Pati Nusa Digital"><span class="eyebrow-dot"></span> DIGITAL SOLUTIONS FOR GROWING BUSINESSES</div>
             <div class="hero-kicker">01 / YOUR DIGITAL PARTNER</div>
-            <h1>Bisnis Anda Layak<br><span class="gradient">Lebih Terlihat.</span></h1>
-            <p>Kami membantu UMKM, usaha lokal, dan profesional membangun kehadiran digital melalui website dan aplikasi Android yang dirancang sesuai kebutuhan bisnis.</p>
+            <h1>Bisnis Anda Keren.<br><span class="gradient">Jangan Online Kayak Hantu.</span></h1>
+            <p>Produk boleh jago, tapi kalau calon pelanggan susah menemukan info Anda, ya mereka bisa lanjut ke kompetitor. Bikin bisnis lebih gampang ditemukan lewat website dan aplikasi yang sesuai kebutuhan.</p>
             <div class="hero-actions"><a class="btn btn-primary" href="projects/nusaweb-apk-studio/">KONSULTASIKAN BISNIS ↗</a><a class="btn btn-secondary" href="#produk">JELAJAHI SOLUSI</a></div>
             <div class="hero-proof"><span>✓</span> Mulai dari kebutuhan nyata <span>·</span> Harga awal transparan <span>·</span> Demo interaktif</div>
           </div><div class="hero-visual visual-discovery">
@@ -123,8 +160,8 @@
           <div class="container hero-layout"><div class="hero-copy">
             <div class="eyebrow"><img class="hero-brand-logo" src="logo.webp" alt="Logo Ganas Pati Nusa Digital"><span class="eyebrow-dot"></span> WHY BUILD WITH US</div>
             <div class="hero-kicker">02 / CLEAR & COLLABORATIVE</div>
-            <h1>Bukan Sekadar Jadi Online.<br><span class="gradient">Dibangun dengan Jelas.</span></h1>
-            <p>Anda mendapat ruang untuk berdiskusi, memahami pilihan teknologi, dan mengetahui biaya sebelum proyek berjalan. Kami mengutamakan solusi yang relevan—bukan fitur berlebihan.</p>
+            <h1>Bukan Cuma Ikut Tren.<br><span class="gradient">Bikin Digital yang Kepakai.</span></h1>
+            <p>Nggak perlu beli fitur yang cuma jadi pajangan. Kita bahas kebutuhan, harga, dan batas pengerjaan dari awal. Biar budget kerja, bukan menguap.</p>
             <div class="hero-actions"><a class="btn btn-primary" href="projects/nusaweb-apk-studio/">LIHAT PAKET & HARGA ↗</a><a class="btn btn-secondary" href="#tentang">KENALI KAMI</a></div>
             <div class="hero-proof"><span>✓</span> Komunikasi langsung <span>·</span> Scope disepakati <span>·</span> Revisi sesuai paket</div>
           </div><div class="hero-visual visual-trust">
@@ -135,7 +172,7 @@
           <div class="container hero-layout"><div class="hero-copy">
             <div class="eyebrow"><img class="hero-brand-logo" src="logo.webp" alt="Logo Ganas Pati Nusa Digital"><span class="eyebrow-dot"></span> WEBSITE · ANDROID APK · DIGITAL PRODUCTS</div>
             <div class="hero-kicker">03 / FROM IDEA TO DIGITAL PRODUCT</div>
-            <h1>Satu Ide. Banyak Cara<br><span class="gradient">Untuk Bertumbuh.</span></h1>
+            <h1>Punya Ide? Jangan Cuma<br><span class="gradient">Jadi Wacana.</span></h1>
             <p>Mulai dari website profil dan katalog, sampai aplikasi Android sederhana. Pilih fondasi yang tepat sekarang, lalu kembangkan fiturnya seiring kebutuhan usaha.</p>
             <div class="hero-actions"><a class="btn btn-primary" href="projects/nusaweb-apk-studio/">LIHAT LAYANAN WEBSITE & APK ↗</a><a class="btn btn-secondary" href="#produk">LIHAT PRODUK DIGITAL</a></div>
             <div class="hero-proof"><span>✓</span> Website responsif <span>·</span> Opsi WebView APK <span>·</span> Pengembangan bertahap</div>
@@ -147,7 +184,7 @@
           <div class="container hero-layout"><div class="hero-copy">
             <div class="eyebrow"><img class="hero-brand-logo" src="logo.webp" alt="Logo Ganas Pati Nusa Digital"><span class="eyebrow-dot"></span> TAKE THE NEXT DIGITAL STEP</div>
             <div class="hero-kicker">04 / LET'S MAKE IT HAPPEN</div>
-            <h1>Mulai dari Kecil.<br><span class="gradient">Siapkan untuk Besar.</span></h1>
+            <h1>Nunggu Siap Terus?<br><span class="gradient">Kompetitor Jalan Duluan.</span></h1>
             <p>Belum yakin harus mulai dari mana? Ceritakan tujuan dan tantangan bisnis Anda. Kami bantu memetakan solusi, estimasi biaya, serta langkah awal yang masuk akal.</p>
             <div class="hero-actions"><a class="btn btn-primary" href="https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20kebutuhan%20website%20atau%20aplikasi." target="_blank" rel="noopener">MULAI KONSULTASI ↗</a><a class="btn btn-secondary" href="projects/nusaweb-apk-studio/">CEK HARGA LAYANAN</a></div>
             <div class="hero-proof"><span>✓</span> Konsultasi kebutuhan <span>·</span> Estimasi awal <span>·</span> Tanpa janji berlebihan</div>
@@ -165,15 +202,15 @@
         <div class="selling-heading reveal">
           <div><div class="section-kicker">WHY CHOOSE US / 04 REASONS</div>
             <h2 class="section-title">Lebih dari Sekadar<br><span class="gradient">Membuat Website.</span></h2>
-            <p class="section-intro">Kami membantu bisnis melangkah ke dunia digital dengan solusi yang masuk akal, biaya yang jelas, dan proses yang bisa dipahami sejak awal.</p>
+            <p class="section-intro">Bisnis nggak harus langsung punya sistem super kompleks. Mulai dari yang penting, tampil lebih siap, lalu upgrade saat bisnis berkembang.</p>
           </div>
           <div class="selling-side-note"><span class="selling-side-mark">N<span>+</span></span><b>YOUR DIGITAL PARTNER</b><small>BE BOLD. BUILD DIGITAL.<br>MAKE IMPACT.</small></div>
         </div>
         <div class="selling-grid">
-          <article class="selling-card reveal"><div class="selling-card-top"><span>01 / VISIBILITY</span><span class="selling-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span></div><h3>Bisnis Lebih Terlihat dan Profesional.</h3><p>Bangun tempat resmi untuk memperkenalkan usaha, menampilkan layanan, dan membantu calon pelanggan menemukan informasi penting.</p><ul><li>Website profil dan katalog</li><li>Tampilan responsif di berbagai perangkat</li><li>Akses kontak dan WhatsApp lebih mudah</li></ul><div class="selling-outcome"><b>MANFAAT</b><span>Calon pelanggan lebih mudah mengenal bisnis Anda.</span></div></article>
-          <article class="selling-card selling-card-featured reveal"><div class="selling-card-top"><span>02 / TRANSPARENCY</span><span class="selling-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 6.5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span></div><h3>Harga Terjangkau. Penawaran Transparan.</h3><p>Mulai dari kebutuhan yang paling penting. Fitur, ruang lingkup, biaya, dan tahapan kerja dibicarakan sebelum proyek berjalan.</p><ul><li>Website mulai Rp500.000</li><li>Android APK starter mulai Rp800.000</li><li>Paket website + APK mulai Rp1.000.000</li></ul><div class="selling-outcome"><b>MANFAAT</b><span>Anda memahami apa yang dibayar dan apa yang didapat.</span></div></article>
-          <article class="selling-card reveal"><div class="selling-card-top"><span>03 / ONE DIGITAL PARTNER</span><span class="selling-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="13" height="16" rx="2"/><path d="M7 8h5M7 12h5M19 8v12M17 10h4"/></svg></span></div><h3>Website dan Android dalam Satu Layanan.</h3><p>Dari halaman promosi hingga aplikasi Android sederhana, pilih teknologi yang sesuai tujuan dan anggaran usaha.</p><ul><li>Landing page dan website bisnis</li><li>Katalog, portofolio, dan kebutuhan khusus</li><li>APK WebView serta opsi pengembangan lanjutan</li></ul><div class="selling-outcome"><b>MANFAAT</b><span>Satu mitra untuk merencanakan kebutuhan digital Anda.</span></div></article>
-          <article class="selling-card reveal"><div class="selling-card-top"><span>04 / SEE BEFORE YOU BUY</span><span class="selling-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="14" rx="2"/><path d="M8 22h8M12 18v4M9 10l2 2 4-4"/></svg></span></div><h3>Lihat Demo. Pahami Proses. Baru Mulai.</h3><p>Jangan hanya membayangkan hasilnya. Jelajahi contoh interaktif untuk mendapatkan gambaran fitur dan pengalaman pengguna.</p><ul><li>Demo website UMKM</li><li>Simulasi kasir dan booking</li><li>Contoh website portofolio</li></ul><div class="selling-outcome"><b>MANFAAT</b><span>Anda bisa mengeksplorasi contoh sebelum menentukan kebutuhan.</span></div></article>
+          <article class="selling-card reveal"><div class="selling-card-top"><span>01 / VISIBILITY</span><span class="selling-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span></div><h3>Jangan Bikin Calon Buyer Main Tebak-Tebakan.</h3><p>Bangun tempat resmi untuk memperkenalkan usaha, menampilkan layanan, dan membantu calon pelanggan menemukan informasi penting.</p><ul><li>Website profil dan katalog</li><li>Tampilan responsif di berbagai perangkat</li><li>Akses kontak dan WhatsApp lebih mudah</li></ul><div class="selling-outcome"><b>MANFAAT</b><span>Calon pelanggan lebih mudah mengenal bisnis Anda.</span></div></article>
+          <article class="selling-card selling-card-featured reveal"><div class="selling-card-top"><span>02 / TRANSPARENCY</span><span class="selling-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 6.5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span></div><h3>Budget Jelas. Nggak Ada Plot Twist.</h3><p>Mulai dari kebutuhan yang paling penting. Fitur, ruang lingkup, biaya, dan tahapan kerja dibicarakan sebelum proyek berjalan.</p><ul><li>Website mulai Rp500.000</li><li>Android APK starter mulai Rp800.000</li><li>Paket website + APK mulai Rp1.000.000</li></ul><div class="selling-outcome"><b>MANFAAT</b><span>Anda memahami apa yang dibayar dan apa yang didapat.</span></div></article>
+          <article class="selling-card reveal"><div class="selling-card-top"><span>03 / ONE DIGITAL PARTNER</span><span class="selling-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="13" height="16" rx="2"/><path d="M7 8h5M7 12h5M19 8v12M17 10h4"/></svg></span></div><h3>Web Ada. APK Bisa. Bisnis Makin Siap.</h3><p>Dari halaman promosi hingga aplikasi Android sederhana, pilih teknologi yang sesuai tujuan dan anggaran usaha.</p><ul><li>Landing page dan website bisnis</li><li>Katalog, portofolio, dan kebutuhan khusus</li><li>APK WebView serta opsi pengembangan lanjutan</li></ul><div class="selling-outcome"><b>MANFAAT</b><span>Satu mitra untuk merencanakan kebutuhan digital Anda.</span></div></article>
+          <article class="selling-card reveal"><div class="selling-card-top"><span>04 / SEE BEFORE YOU BUY</span><span class="selling-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="14" rx="2"/><path d="M8 22h8M12 18v4M9 10l2 2 4-4"/></svg></span></div><h3>Cek Demo Dulu. Biar Nggak Beli Kucing dalam Karung.</h3><p>Jangan hanya membayangkan hasilnya. Jelajahi contoh interaktif untuk mendapatkan gambaran fitur dan pengalaman pengguna.</p><ul><li>Demo website UMKM</li><li>Simulasi kasir dan booking</li><li>Contoh website portofolio</li></ul><div class="selling-outcome"><b>MANFAAT</b><span>Anda bisa mengeksplorasi contoh sebelum menentukan kebutuhan.</span></div></article>
         </div>
         <div class="selling-bottom reveal"><div><span class="selling-bottom-kicker">LET'S BUILD YOUR NEXT STEP</span><h3>Punya kebutuhan digital yang ingin diwujudkan?</h3><p>Ceritakan tujuan bisnis Anda. Kami bantu petakan opsi dan estimasi awalnya.</p></div><div class="selling-bottom-actions"><a class="btn btn-primary" href="projects/nusaweb-apk-studio/">LIHAT LAYANAN & HARGA ↗</a><a class="btn btn-secondary" href="https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20kebutuhan%20digital%20bisnis." target="_blank" rel="noopener">KONSULTASI WHATSAPP</a></div></div>
         <p class="selling-disclaimer">Catatan: harga merupakan harga awal. Ruang lingkup, fitur, revisi, dan biaya pihak ketiga mengikuti penawaran yang disepakati. APK starter menggunakan pendekatan WebView, bukan aplikasi native penuh. Demo yang tersedia merupakan simulasi konsep, bukan sistem produksi.</p>
@@ -274,27 +311,31 @@
     <section class="closing" id="signature"><div class="container reveal"><img class="closing-logo" src="logo.webp" alt="Logo Ganas Pati Nusa Digital"><h2>GANAS PATI <span class="gradient">NUSA DIGITAL</span></h2><p>Bersama Digital, Membangun Negeri.</p><div class="signature">INNOVATE&nbsp; • &nbsp;EMPOWER&nbsp; • &nbsp;TRANSFORM</div></div></section>
   </main>
 
-  <div class="floating-tools">
-    <button class="float-btn float-wa" id="assistantLauncher" type="button" aria-label="Buka pilihan asisten dan WhatsApp" aria-expanded="false"><img src="logo.webp" alt="Ganas Pati Nusa Digital"></button>
+<div class="floating-tools">
+    <button class="float-btn float-wa" id="assistantLauncher" type="button" aria-label="Buka asisten dan pilihan konsultasi" aria-expanded="false" aria-controls="assistantMenu"><img src="logo.webp" alt="Logo Ganas Pati Nusa Digital"></button>
   </div>
   <div class="assistant-menu" id="assistantMenu" aria-hidden="true">
-    <h3>Butuh bantuan digital?</h3><p>Pilih cara konsultasi yang paling nyaman.</p>
-    <button type="button" id="openAssistant">Chat dengan Asisten</button>
-    <a class="menu-wa" href="https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20mengenai%20website%20atau%20aplikasi%20Android." target="_blank" rel="noopener">Langsung Chat WhatsApp</a>
+    <h3>Butuh upgrade digital?</h3><p>Jangan biarkan calon pelanggan cuma nemu kompetitor. Pilih langkah berikutnya.</p>
+    <button type="button" id="openAssistant">Tanya asisten dulu ↗</button>
+    <a class="menu-wa" href="https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20kebutuhan%20digital%20bisnis." target="_blank" rel="noopener">Gas konsultasi via WhatsApp ↗</a>
   </div>
-  <section class="assistant-panel" id="assistantPanel" aria-label="Asisten informasi">
-    <button class="assistant-close" id="closeAssistant" type="button" aria-label="Tutup">×</button>
-    <h3>Asisten Ganas Pati Nusa Digital</h3>
-    <p>Pilih pertanyaan untuk melihat informasi awal. Untuk konsultasi langsung, gunakan WhatsApp.</p>
+  <section class="assistant-panel" id="assistantPanel" aria-label="Asisten informasi digital" aria-hidden="true">
+    <button class="assistant-close" id="closeAssistant" type="button" aria-label="Tutup asisten">×</button>
+    <h3>Teman Ngobrol Digital</h3>
+    <p class="assistant-subtitle">Cari tahu layanan, harga, dan langkah awal. Nggak perlu paham istilah teknis dulu.</p>
+    <div class="assistant-welcome"><img src="logo.webp" alt=""><div><strong>Halo, calon digital upgrader! 👋</strong><span>Ada yang bisa kita beresin hari ini?</span></div></div>
+    <input class="assistant-search" id="assistantSearch" type="search" placeholder="Cari: harga, website, APK, proses..." aria-label="Cari topik bantuan">
     <div class="assistant-questions">
-      <button type="button" data-answer="Kami melayani pembuatan website profil usaha, landing page, katalog produk, website portofolio, serta aplikasi Android sederhana berbasis WebView dan solusi custom sesuai kebutuhan.">Layanan apa saja yang tersedia?</button>
-      <button type="button" data-answer="Harga awal: website basic mulai Rp500.000, APK Android starter mulai Rp800.000, dan paket website + APK mulai Rp1.000.000. Harga akhir mengikuti fitur dan ruang lingkup pekerjaan.">Berapa harga pembuatan?</button>
-      <button type="button" data-answer="Proses dimulai dari konsultasi kebutuhan, penawaran ruang lingkup dan harga, persetujuan serta DP 50%, pengerjaan dan revisi sesuai paket, lalu pelunasan dan serah terima.">Bagaimana proses pengerjaannya?</button>
-      <button type="button" data-answer="Bisa. Kami dapat membahas kebutuhan UMKM, profil perusahaan, katalog, pemesanan, portofolio, dan aplikasi Android. Silakan jelaskan alur yang dibutuhkan melalui WhatsApp.">Apakah bisa dibuat sesuai kebutuhan?</button>
+      <button type="button" data-answer="service">🚀 Layanan apa yang bisa dibuat?</button>
+      <button type="button" data-answer="price">💸 Berapa budget awalnya?</button>
+      <button type="button" data-answer="process">🧭 Gimana alur pengerjaannya?</button>
+      <button type="button" data-answer="apk">📱 APK-nya native atau WebView?</button>
+      <button type="button" data-answer="demo">👀 Bisa lihat contoh dulu?</button>
+      <button type="button" data-answer="custom">🛠️ Bisa request fitur khusus?</button>
     </div>
-    <div class="assistant-answer" id="assistantAnswer">Halo! Saya asisten informasi otomatis. Silakan pilih salah satu pertanyaan di atas.</div>
-    <a class="menu-wa" href="https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20mengenai%20website%20atau%20aplikasi%20Android." target="_blank" rel="noopener">Lanjut konsultasi via WhatsApp</a>
-    <p style="margin-top:9px">Asisten ini menggunakan jawaban otomatis/preset, bukan AI generatif atau staf live.</p>
+    <div class="assistant-answer" id="assistantAnswer" role="status" aria-live="polite">Pilih topik di atas atau ketik kata kunci. Kita mulai dari kebutuhan, bukan jargon. ✨</div>
+    <div class="assistant-cta"><a class="menu-wa" id="assistantWhatsApp" href="https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20kebutuhan%20digital%20bisnis." target="_blank" rel="noopener">Lanjut ke WhatsApp ↗</a><button class="assistant-reset" id="assistantReset" type="button">Mulai ulang</button></div>
+    <p class="assistant-disclaimer">Catatan jujur: ini asisten informasi otomatis berbasis topik, bukan AI generatif atau staf live. Untuk estimasi final, tim akan konfirmasi kebutuhan Anda.</p>
   </section>
   <footer><div class="container footer-inner"><div class="footer-brand">GANAS PATI NUSA DIGITAL</div><div>Rise of a Digital Nation · © <span id="year">2027</span></div><div>Bersama Digital, Membangun Negeri</div></div></footer>
   <script>
@@ -329,26 +370,41 @@
     }));
 
 
-    const launcher=document.getElementById('assistantLauncher');
-    const menu=document.getElementById('assistantMenu');
-    const panel=document.getElementById('assistantPanel');
-    const answer=document.getElementById('assistantAnswer');
-    launcher?.addEventListener('click',()=>{
-      const opened=menu.classList.toggle('open');
-      menu.setAttribute('aria-hidden',String(!opened));
-      launcher.setAttribute('aria-expanded',String(opened));
-    });
-    document.getElementById('openAssistant')?.addEventListener('click',()=>{
-      menu.classList.remove('open');menu.setAttribute('aria-hidden','true');
-      launcher.setAttribute('aria-expanded','false');panel.classList.add('open');
-    });
-    document.getElementById('closeAssistant')?.addEventListener('click',()=>panel.classList.remove('open'));
-    document.querySelectorAll('.assistant-questions [data-answer]').forEach(btn=>btn.addEventListener('click',()=>{answer.textContent=btn.dataset.answer;}));
-    document.addEventListener('click',e=>{
-      if(menu.classList.contains('open')&&!menu.contains(e.target)&&!launcher.contains(e.target)){
-        menu.classList.remove('open');menu.setAttribute('aria-hidden','true');launcher.setAttribute('aria-expanded','false');
+
+    (() => {
+      const launcher=document.getElementById('assistantLauncher'),menu=document.getElementById('assistantMenu'),panel=document.getElementById('assistantPanel');
+      const answer=document.getElementById('assistantAnswer'),search=document.getElementById('assistantSearch'),wa=document.getElementById('assistantWhatsApp');
+      if(!launcher||!menu||!panel||!answer)return;
+      const responses={
+        service:{title:'Layanan yang bisa dibangun',text:'Mulai dari website profil usaha, landing page, katalog produk, portofolio, sampai aplikasi Android sederhana. Kita pilih yang paling kepakai buat bisnis Anda—bukan bikin fitur cuma biar kelihatan canggih.'},
+        price:{title:'Budget awal yang transparan',text:'Website basic mulai Rp500.000 • APK WebView starter mulai Rp800.000 • Bundle website + APK mulai Rp1.000.000. Harga final menyesuaikan fitur, materi, dan scope. Jadi nggak ada biaya siluman yang sengaja disembunyikan.'},
+        process:{title:'Alurnya simpel',text:'1. Ceritakan kebutuhan.\n2. Kami petakan fitur dan kirim estimasi.\n3. Sepakati scope dan DP 50%.\n4. Pengerjaan, demo, dan revisi sesuai paket.\n5. Pelunasan lalu serah terima.\nSemua dibahas dulu. Nggak pakai plot twist biaya.'},
+        apk:{title:'Biar nggak salah ekspektasi',text:'Paket APK starter Rp800.000 memakai WebView: website dikemas menjadi aplikasi Android untuk instalasi langsung. Itu bukan aplikasi native penuh. Jika butuh fitur perangkat, database, login, atau proses offline kompleks, kita estimasi sebagai proyek custom.'},
+        demo:{title:'Lihat dulu sebelum deal',text:'Ada empat contoh interaktif: website UMKM, simulasi kasir, portfolio, dan booking layanan. Demo ini untuk menunjukkan konsep dan alur UI—belum terhubung ke backend produksi.'},
+        custom:{title:'Bisa dibahas sesuai kebutuhan',text:'Bisa. Ceritakan proses bisnis yang ingin dipermudah, siapa yang akan memakai, dan fitur wajibnya. Kami bantu bedakan mana yang perlu dibuat sekarang dan mana yang bisa masuk tahap berikutnya.'}
+      };
+      function setAnswer(key){
+        const item=responses[key];if(!item)return;
+        answer.textContent=item.title+'\n'+item.text;
+        const msg='Halo Ganas Pati Nusa Digital, saya ingin konsultasi tentang '+item.title.toLowerCase()+'. Mohon bantu estimasi dan rekomendasi sesuai kebutuhan saya.';
+        wa.href='https://wa.me/6287894020222?text='+encodeURIComponent(msg);
       }
-    });
+      function closeMenu(){menu.classList.remove('open');menu.setAttribute('aria-hidden','true');launcher.setAttribute('aria-expanded','false');}
+      function closePanel(){panel.classList.remove('open');panel.setAttribute('aria-hidden','true');}
+      launcher.addEventListener('click',()=>{const opened=menu.classList.toggle('open');menu.setAttribute('aria-hidden',String(!opened));launcher.setAttribute('aria-expanded',String(opened));});
+      document.getElementById('openAssistant')?.addEventListener('click',()=>{closeMenu();panel.classList.add('open');panel.setAttribute('aria-hidden','false');search?.focus();});
+      document.getElementById('closeAssistant')?.addEventListener('click',closePanel);
+      document.querySelectorAll('.assistant-questions [data-answer]').forEach(btn=>btn.addEventListener('click',()=>setAnswer(btn.dataset.answer)));
+      search?.addEventListener('input',()=>{
+        const q=search.value.trim().toLowerCase();let shown=0;
+        document.querySelectorAll('.assistant-questions button').forEach(btn=>{const show=!q||btn.textContent.toLowerCase().includes(q)||responses[btn.dataset.answer].text.toLowerCase().includes(q);btn.hidden=!show;if(show)shown++;});
+        if(q&&shown===0)answer.textContent='Belum ketemu topik yang pas. Coba kata “harga”, “website”, “APK”, atau lanjut konsultasi lewat WhatsApp.';
+      });
+      document.getElementById('assistantReset')?.addEventListener('click',()=>{if(search)search.value='';document.querySelectorAll('.assistant-questions button').forEach(btn=>btn.hidden=false);answer.textContent='Pilih topik di atas atau ketik kata kunci. Kita mulai dari kebutuhan, bukan jargon. ✨';wa.href='https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20kebutuhan%20digital%20bisnis.';});
+      document.addEventListener('click',e=>{if(menu.classList.contains('open')&&!menu.contains(e.target)&&!launcher.contains(e.target))closeMenu();});
+      document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closePanel();}});
+    })();
+
  
   
     // Four-slide hero carousel: autoplay, manual navigation, and accessible pause control.
