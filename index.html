@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050d27">
+  <meta name="description" content="Ganas Pati Nusa Digital — Bersama Digital, Membangun Negeri. Innovate, Empower, Transform.">
+  <title>Ganas Pati Nusa Digital — Rise of a Digital Nation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#050D27;--deep:#0A1B43;--blue:#087FE8;--cyan:#16C8F5;--lime:#B8F000;--white:#F5F8FF;--muted:#aab9d5;--line:rgba(117,184,255,.16)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% -15%,#12356b 0,transparent 48%),radial-gradient(ellipse at 85% 55%,rgba(8,127,232,.12),transparent 32%),linear-gradient(180deg,#050d27,#07132f 60%,#050d27)}
+    body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(22,200,245,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(22,200,245,.09) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+    a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 44px));margin:auto}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(5,13,39,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}.brand img{width:43px;height:43px;object-fit:contain;border-radius:50%}.brand span{font-size:12px;line-height:1.25}.brand b{display:block;color:var(--lime);font-size:11px;letter-spacing:.16em}
+    .nav-links{display:flex;align-items:center;gap:27px;color:#c3cee2;font-size:12px;font-weight:600}.nav-links a:hover{color:var(--cyan)}.nav-cta{border:1px solid rgba(22,200,245,.5);padding:10px 16px;border-radius:999px;color:var(--cyan)}
+    .hero{min-height:calc(100vh - 76px);display:grid;place-items:center;text-align:center;position:relative;padding:74px 0 96px}.hero:before{content:"";position:absolute;width:min(780px,90vw);height:min(780px,90vw);border:1px solid rgba(22,200,245,.12);border-radius:50%;box-shadow:0 0 90px rgba(8,127,232,.09),inset 0 0 90px rgba(8,127,232,.06);pointer-events:none}
+    .hero-content{position:relative;z-index:1;max-width:900px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.25em;text-transform:uppercase}.eyebrow:before,.eyebrow:after{content:"";height:1px;width:32px;background:linear-gradient(90deg,transparent,var(--lime))}
+    .hero-logo{display:block;width:min(390px,70vw);aspect-ratio:1;object-fit:contain;margin:26px auto 24px;filter:drop-shadow(0 0 32px rgba(8,127,232,.3));animation:float 6s ease-in-out infinite}
+    h1{font-size:clamp(38px,7vw,76px);line-height:1.03;letter-spacing:-.065em;margin:18px 0 16px;font-weight:900}.gradient{background:linear-gradient(95deg,var(--cyan),#5aaeff 48%,var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:660px;margin:0 auto;color:#bdcbe1;font-size:clamp(15px,2vw,18px)}.hero-actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.04em;transition:.25s}.btn-primary{background:linear-gradient(100deg,var(--blue),#0aa9ed);box-shadow:0 8px 30px rgba(8,127,232,.24)}.btn-secondary{border:1px solid rgba(184,240,0,.45);color:var(--lime)}.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+    .scroll-note{position:absolute;bottom:28px;color:#6e83a9;font-size:10px;letter-spacing:.2em;text-transform:uppercase}.scroll-note:after{content:"";display:block;width:1px;height:26px;margin:8px auto 0;background:linear-gradient(var(--cyan),transparent)}
+    section{padding:100px 0;position:relative}.section-kicker{font-size:10px;color:var(--cyan);font-weight:800;letter-spacing:.25em;text-transform:uppercase}.section-title{font-size:clamp(30px,4.5vw,48px);line-height:1.13;letter-spacing:-.05em;margin:13px 0 18px}.section-intro{max-width:690px;color:var(--muted);margin:0}.center{text-align:center}.center .section-intro{margin-inline:auto}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.quote{font-size:clamp(22px,3vw,34px);font-weight:800;line-height:1.35;letter-spacing:-.035em;border-left:3px solid var(--lime);padding:8px 0 8px 25px}.quote em{font-style:normal;color:var(--lime)}.intro-copy{color:var(--muted);font-size:14px}
+    .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}.pillar,.scene,.value-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(13,35,77,.8),rgba(7,19,47,.72));border-radius:18px;padding:25px;transition:.3s}.pillar:hover,.scene:hover,.value-card:hover{border-color:rgba(22,200,245,.5);transform:translateY(-4px)}.pillar-no{font-size:11px;color:var(--lime);letter-spacing:.18em;font-weight:800}.pillar h3{font-size:17px;margin:10px 0 5px}.pillar p,.value-card p{font-size:13px;color:var(--muted);margin:0}
+    .vision{background:linear-gradient(180deg,transparent,rgba(8,32,72,.48),transparent)}.vision-panel{padding:56px;border-radius:26px;border:1px solid rgba(22,200,245,.2);background:radial-gradient(ellipse at 80% 0,rgba(8,127,232,.2),transparent 45%),linear-gradient(135deg,rgba(10,27,67,.92),rgba(5,13,39,.95));position:relative;overflow:hidden}.vision-panel:after{content:"GN";position:absolute;right:22px;bottom:-85px;font-size:250px;font-weight:900;letter-spacing:-.12em;color:rgba(22,200,245,.035);pointer-events:none}.vision-panel>*{position:relative;z-index:1}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}.value-card{padding:27px}.value-card .symbol{font-size:24px;color:var(--lime)}.value-card h3{margin:12px 0 7px;font-size:17px}
+    .timeline{margin-top:45px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.scene{padding:24px;min-height:200px;position:relative;overflow:hidden}.scene:before{content:"";position:absolute;top:0;left:0;width:100%;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--lime))}.scene-time{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.13em}.scene h3{font-size:17px;margin:13px 0 8px}.scene p{color:var(--muted);font-size:12px;margin:0}.scene-number{position:absolute;right:18px;bottom:-23px;font-size:80px;font-weight:900;color:rgba(22,200,245,.055);line-height:1}
+    .palette{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.swatch{flex:1 1 145px;border:1px solid rgba(255,255,255,.1);border-radius:13px;overflow:hidden;background:rgba(255,255,255,.03)}.swatch-color{height:62px}.swatch-info{padding:11px 13px}.swatch-info b{display:block;font-size:11px}.swatch-info small{font-size:10px;color:var(--muted)}
+    .closing{text-align:center;padding:110px 0 120px;background:radial-gradient(ellipse at center,rgba(8,127,232,.15),transparent 58%)}.closing-logo{width:145px;height:145px;object-fit:contain;margin:0 auto 22px;filter:drop-shadow(0 0 24px rgba(22,200,245,.28))}.closing h2{font-size:clamp(27px,4vw,44px);letter-spacing:-.04em;margin:0}.closing p{color:var(--muted);margin:8px 0 18px}.signature{color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.25em}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#7185a9;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.footer-brand{color:#cbd7eb;font-weight:700}
+    .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    @media(max-width:760px){.nav-inner{height:66px}.nav-links{gap:13px}.nav-links a:not(.nav-cta){display:none}.brand img{width:37px;height:37px}.hero{min-height:calc(100svh - 66px);padding:60px 0 80px}.intro-grid{grid-template-columns:1fr;gap:24px}.pillars,.values{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}.vision-panel{padding:32px 24px}section{padding:75px 0}}
+    @media(max-width:480px){.container{width:min(100% - 32px,1160px)}.timeline{grid-template-columns:1fr}.nav-cta{padding:8px 12px}.hero-logo{width:min(300px,74vw)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="container nav-inner">
+    <a class="brand" href="#home" aria-label="Ganas Pati Nusa Digital, beranda"><img src="logo.webp" alt=""><span>GANAS PATI<b>NUSA DIGITAL</b></span></a>
+    <nav class="nav-links" aria-label="Navigasi utama"><a href="#tentang">Tentang</a><a href="#visi">Visi</a><a href="#perjalanan">Perjalanan</a><a href="#identitas">Identitas</a><a class="nav-cta" href="#signature">Brand Signature ↗</a></nav>
+  </div></header>
+
+  <main>
+    <section class="hero" id="home"><div class="container hero-content">
+      <div class="eyebrow">Rise of a Digital Nation</div>
+      <img class="hero-logo" src="logo.webp" alt="Logo resmi Ganas Pati Nusa Digital">
+      <h1>Building the Future.<br><span class="gradient">Connecting the Nation.</span></h1>
+      <p>Bersama Digital, Membangun Negeri. Menghubungkan potensi, memberdayakan manusia, dan mendorong transformasi digital untuk masa depan Indonesia.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#tentang">JELAJAHI IDENTITAS <span aria-hidden="true">&nbsp;↘</span></a><a class="btn btn-secondary" href="#visi">KENALI VISI KAMI</a></div>
+    </div><div class="scroll-note">Scroll to explore</div></section>
+
+    <section id="tentang"><div class="container intro-grid">
+      <div class="reveal"><div class="section-kicker">01 / Who we are</div><h2 class="section-title">Teknologi untuk<br><span class="gradient">kemajuan bersama.</span></h2><p class="section-intro">Ganas Pati Nusa Digital hadir sebagai identitas transformasi digital—sebuah gerakan yang menghubungkan manusia, institusi, bisnis, dan wilayah Nusantara melalui inovasi.</p></div>
+      <div class="reveal"><div class="quote">“Membangun teknologi. Menghubungkan manusia. <em>Memberdayakan Indonesia.</em>”</div><p class="intro-copy">Teknologi bukan sekadar sistem baru. Teknologi membuka kesempatan, menghubungkan potensi, dan menciptakan masa depan yang lebih baik.</p></div>
+    </div>
+      <div class="container pillars reveal"><article class="pillar"><div class="pillar-no">01 — INNOVATION</div><h3>Inovasi yang bermakna</h3><p>Menghadirkan gagasan dan pendekatan digital yang relevan untuk menjawab tantangan.</p></article><article class="pillar"><div class="pillar-no">02 — CONNECTIVITY</div><h3>Koneksi tanpa batas</h3><p>Menghubungkan komunitas, institusi, bisnis, dan wilayah dalam satu ekosistem.</p></article><article class="pillar"><div class="pillar-no">03 — EMPOWERMENT</div><h3>Pemberdayaan berkelanjutan</h3><p>Mendorong potensi manusia dan kolaborasi sebagai kekuatan kemajuan negeri.</p></article></div>
+    </section>
+
+    <section class="vision" id="visi"><div class="container"><div class="vision-panel reveal"><div class="section-kicker">02 / Our direction</div><h2 class="section-title">RISE OF A<br><span class="gradient">DIGITAL NATION.</span></h2><p class="section-intro">Sebuah negeri sebagai ekosistem yang dibangun dan dihubungkan oleh teknologi. Kota, infrastruktur, data, dan manusia bergerak bersama dalam satu visi transformasi.</p>
+      <div class="values"><article class="value-card"><div class="symbol">↗</div><h3>Innovate</h3><p>Menciptakan solusi dan membuka kemungkinan baru melalui inovasi.</p></article><article class="value-card"><div class="symbol">◎</div><h3>Empower</h3><p>Memberdayakan manusia, komunitas, dan institusi dengan teknologi.</p></article><article class="value-card"><div class="symbol">◇</div><h3>Transform</h3><p>Mengubah potensi menjadi kemajuan yang terhubung dan berkelanjutan.</p></article></div>
+    </div></div></section>
+
+    <section id="perjalanan"><div class="container"><div class="center reveal"><div class="section-kicker">03 / The journey</div><h2 class="section-title">Dari visi menjadi <span class="gradient">gerakan.</span></h2><p class="section-intro">Enam babak perjalanan visual yang menggambarkan energi digital menyatu menjadi identitas Ganas Pati Nusa Digital.</p></div>
+      <div class="timeline">
+        <article class="scene reveal"><div class="scene-time">00—05 SEC</div><h3>The Beginning</h3><p>Awal sebuah visi. Cahaya pertama muncul dari ruang gelap dan membuka jalan menuju masa depan.</p><span class="scene-number">01</span></article>
+        <article class="scene reveal"><div class="scene-time">05—12 SEC</div><h3>Building a Nation</h3><p>Infrastruktur, kota, dan komunitas terhubung dalam gambaran pembangunan negeri.</p><span class="scene-number">02</span></article>
+        <article class="scene reveal"><div class="scene-time">12—20 SEC</div><h3>Digital Transformation</h3><p>Jaringan data menghubungkan kepulauan, institusi, bisnis, dan masyarakat.</p><span class="scene-number">03</span></article>
+        <article class="scene reveal"><div class="scene-time">20—28 SEC</div><h3>The Power of GN</h3><p>Partikel, pixel, dan jalur cahaya berkumpul menuju simbol GN.</p><span class="scene-number">04</span></article>
+        <article class="scene reveal"><div class="scene-time">28—35 SEC</div><h3>Brand Reveal</h3><p>Logo asli tampil sebagai pusat identitas dengan nama dan tagline yang jelas.</p><span class="scene-number">05</span></article>
+        <article class="scene reveal"><div class="scene-time">35—40 SEC</div><h3>Final Signature</h3><p>Identitas ditahan dalam komposisi yang bersih sebelum menutup dengan elegan.</p><span class="scene-number">06</span></article>
+      </div>
+    </div></section>
+
+    <section id="identitas"><div class="container"><div class="reveal"><div class="section-kicker">04 / Visual identity</div><h2 class="section-title">Satu identitas.<br><span class="gradient">Energi masa depan.</span></h2><p class="section-intro">Palet warna memadukan kedalaman midnight navy, energi electric blue dan cyan, serta aksen neon lime sebagai simbol pertumbuhan.</p></div>
+      <div class="palette reveal">
+        <div class="swatch"><div class="swatch-color" style="background:#050D27"></div><div class="swatch-info"><b>Midnight Navy</b><small>#050D27 · Kedalaman</small></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#0A1B43"></div><div class="swatch-info"><b>Deep Navy</b><small>#0A1B43 · Lingkungan</small></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#087FE8"></div><div class="swatch-info"><b>Electric Blue</b><small>#087FE8 · Konektivitas</small></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#16C8F5"></div><div class="swatch-info"><b>Cyan</b><small>#16C8F5 · Cahaya digital</small></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#B8F000"></div><div class="swatch-info"><b>Neon Lime</b><small>#B8F000 · Pertumbuhan</small></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#F5F8FF"></div><div class="swatch-info"><b>White</b><small>#F5F8FF · Kejelasan</small></div></div>
+      </div>
+    </div></section>
+
+    <section class="closing" id="signature"><div class="container reveal"><img class="closing-logo" src="logo.webp" alt="Logo Ganas Pati Nusa Digital"><h2>GANAS PATI <span class="gradient">NUSA DIGITAL</span></h2><p>Bersama Digital, Membangun Negeri.</p><div class="signature">INNOVATE&nbsp; • &nbsp;EMPOWER&nbsp; • &nbsp;TRANSFORM</div></div></section>
+  </main>
+  <footer><div class="container footer-inner"><div class="footer-brand">GANAS PATI NUSA DIGITAL</div><div>Rise of a Digital Nation · © <span id="year">2027</span></div><div>Bersama Digital, Membangun Negeri</div></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}), {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
