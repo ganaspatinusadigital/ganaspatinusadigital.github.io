@@ -62,7 +62,15 @@
     .floating-tools{position:fixed;right:20px;bottom:20px;z-index:60;display:grid;gap:10px;justify-items:end}.float-btn{width:58px;height:58px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 34px rgba(0,0,0,.38);cursor:pointeroverflow:hidden;background:#102b4b;border:1px solid rgba(22,200,245,.65)overflow:hidden;background:#102b4b;border:1px solid rgba(22,200,245,.65)}.float-wa img{width:100%;height:100%;padding:5px;object-fit:contain;border-radius:50%}.float-wa img{width:100%;height:100%;padding:5px;object-fit:contain;border-radius:50%}.float-wa{background:#18c86b;color:#fff}.assistant-panel{position:fixed;right:20px;bottom:158px;width:min(340px,calc(100vw - 32px));z-index:61;background:#0b1d3c;border:1px solid rgba(22,200,245,.38);border-radius:18px;box-shadow:0 22px 70px #0009;padding:18px;display:none;color:#f5f8ff}.assistant-panel.open{display:block}.assistant-panel h3{margin:0 0 5px;font-size:17px}.assistant-panel p{font-size:12px;color:#afc0d9;margin:0 0 12px}.assistant-answer{min-height:62px;padding:12px;border-radius:12px;background:#10294b;color:#d6e5f8;font-size:12px;margin:10px 0}.assistant-actions{display:grid;gap:7px}.assistant-actions button,.assistant-actions a{padding:9px 11px;border-radius:10px;text-align:left;background:#132f50;border:1px solid #294b6d;color:#dff7ff;font-size:12px;cursor:pointer}.assistant-actions .wa-direct{background:#18a85e;color:white;text-align:center;font-weight:800}.assistant-close{float:right;border:0;background:transparent;color:#9eb4d0;font-size:20px;cursor:pointer}@media(max-width:480px){.floating-tools{right:13px;bottom:14px}.float-btn{width:52px;height:52px}.assistant-panel{right:12px;bottom:137px}}
 
     .faq-list{max-width:850px;margin:34px auto 0;border-top:1px solid var(--line)}.faq-list details{border-bottom:1px solid var(--line);padding:17px 4px}.faq-list summary{cursor:pointer;font-weight:700;color:#eaf3ff;font-size:14px}.faq-list details p{color:var(--muted);font-size:13px;margin:10px 0 0;max-width:760px}.faq-list summary::marker{color:var(--lime)}
-  </style>
+  
+    .assistant-menu{position:fixed;right:20px;bottom:92px;width:min(290px,calc(100vw - 32px));z-index:62;background:#0b1d3c;border:1px solid rgba(22,200,245,.38);border-radius:16px;padding:14px;box-shadow:0 18px 55px #0009;display:none;color:#f5f8ff}
+    .assistant-menu.open{display:block}.assistant-menu h3{font-size:15px;margin:0 0 5px}.assistant-menu p{font-size:12px;color:#afc0d9;margin:0 0 10px}
+    .assistant-menu button,.assistant-menu a{display:block;width:100%;padding:11px;border-radius:10px;margin-top:7px;text-align:left;background:#132f50;border:1px solid #294b6d;color:#e7faff;font-size:12px;font-weight:700;text-decoration:none;cursor:pointer}
+    .assistant-menu .menu-wa{background:#18a85e;color:white;text-align:center}
+    .assistant-panel{bottom:220px;max-height:min(430px,65vh);overflow:auto}
+    .assistant-questions button{display:block;width:100%;margin:6px 0;padding:9px;border-radius:9px;text-align:left;background:#132f50;border:1px solid #294b6d;color:#dff7ff;font-size:12px;cursor:pointer}
+    @media(max-width:480px){.assistant-menu{right:13px;bottom:76px}.assistant-panel{right:12px;bottom:205px}}
+ </style>
 </head>
 <body>
   <header class="nav"><div class="container nav-inner">
@@ -174,7 +182,28 @@
     <section class="closing" id="signature"><div class="container reveal"><img class="closing-logo" src="logo.webp" alt="Logo Ganas Pati Nusa Digital"><h2>GANAS PATI <span class="gradient">NUSA DIGITAL</span></h2><p>Bersama Digital, Membangun Negeri.</p><div class="signature">INNOVATE&nbsp; • &nbsp;EMPOWER&nbsp; • &nbsp;TRANSFORM</div></div></section>
   </main>
 
-  <div class="floating-tools"><a class="float-btn float-wa" href="https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20mengenai%20pembuatan%20website%20atau%20aplikasi%20Android." target="_blank" rel="noopener" aria-label="Chat WhatsApp Ganas Pati Nusa Digital"><img src="logo.webp" alt="Ganas Pati Nusa Digital"></a></div>
+  <div class="floating-tools">
+    <button class="float-btn float-wa" id="assistantLauncher" type="button" aria-label="Buka pilihan asisten dan WhatsApp" aria-expanded="false"><img src="logo.webp" alt="Ganas Pati Nusa Digital"></button>
+  </div>
+  <div class="assistant-menu" id="assistantMenu" aria-hidden="true">
+    <h3>Butuh bantuan digital?</h3><p>Pilih cara konsultasi yang paling nyaman.</p>
+    <button type="button" id="openAssistant">Chat dengan Asisten</button>
+    <a class="menu-wa" href="https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20mengenai%20website%20atau%20aplikasi%20Android." target="_blank" rel="noopener">Langsung Chat WhatsApp</a>
+  </div>
+  <section class="assistant-panel" id="assistantPanel" aria-label="Asisten informasi">
+    <button class="assistant-close" id="closeAssistant" type="button" aria-label="Tutup">×</button>
+    <h3>Asisten Ganas Pati Nusa Digital</h3>
+    <p>Pilih pertanyaan untuk melihat informasi awal. Untuk konsultasi langsung, gunakan WhatsApp.</p>
+    <div class="assistant-questions">
+      <button type="button" data-answer="Kami melayani pembuatan website profil usaha, landing page, katalog produk, website portofolio, serta aplikasi Android sederhana berbasis WebView dan solusi custom sesuai kebutuhan.">Layanan apa saja yang tersedia?</button>
+      <button type="button" data-answer="Harga awal: website basic mulai Rp500.000, APK Android starter mulai Rp800.000, dan paket website + APK mulai Rp1.000.000. Harga akhir mengikuti fitur dan ruang lingkup pekerjaan.">Berapa harga pembuatan?</button>
+      <button type="button" data-answer="Proses dimulai dari konsultasi kebutuhan, penawaran ruang lingkup dan harga, persetujuan serta DP 50%, pengerjaan dan revisi sesuai paket, lalu pelunasan dan serah terima.">Bagaimana proses pengerjaannya?</button>
+      <button type="button" data-answer="Bisa. Kami dapat membahas kebutuhan UMKM, profil perusahaan, katalog, pemesanan, portofolio, dan aplikasi Android. Silakan jelaskan alur yang dibutuhkan melalui WhatsApp.">Apakah bisa dibuat sesuai kebutuhan?</button>
+    </div>
+    <div class="assistant-answer" id="assistantAnswer">Halo! Saya asisten informasi otomatis. Silakan pilih salah satu pertanyaan di atas.</div>
+    <a class="menu-wa" href="https://wa.me/6287894020222?text=Halo%20Ganas%20Pati%20Nusa%20Digital%2C%20saya%20ingin%20konsultasi%20mengenai%20website%20atau%20aplikasi%20Android." target="_blank" rel="noopener">Lanjut konsultasi via WhatsApp</a>
+    <p style="margin-top:9px">Asisten ini menggunakan jawaban otomatis/preset, bukan AI generatif atau staf live.</p>
+  </section>
   <footer><div class="container footer-inner"><div class="footer-brand">GANAS PATI NUSA DIGITAL</div><div>Rise of a Digital Nation · © <span id="year">2027</span></div><div>Bersama Digital, Membangun Negeri</div></div></footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
@@ -207,6 +236,28 @@
       }
     }));
 
+
+    const launcher=document.getElementById('assistantLauncher');
+    const menu=document.getElementById('assistantMenu');
+    const panel=document.getElementById('assistantPanel');
+    const answer=document.getElementById('assistantAnswer');
+    launcher?.addEventListener('click',()=>{
+      const opened=menu.classList.toggle('open');
+      menu.setAttribute('aria-hidden',String(!opened));
+      launcher.setAttribute('aria-expanded',String(opened));
+    });
+    document.getElementById('openAssistant')?.addEventListener('click',()=>{
+      menu.classList.remove('open');menu.setAttribute('aria-hidden','true');
+      launcher.setAttribute('aria-expanded','false');panel.classList.add('open');
+    });
+    document.getElementById('closeAssistant')?.addEventListener('click',()=>panel.classList.remove('open'));
+    document.querySelectorAll('.assistant-questions [data-answer]').forEach(btn=>btn.addEventListener('click',()=>{answer.textContent=btn.dataset.answer;}));
+    document.addEventListener('click',e=>{
+      if(menu.classList.contains('open')&&!menu.contains(e.target)&&!launcher.contains(e.target)){
+        menu.classList.remove('open');menu.setAttribute('aria-hidden','true');launcher.setAttribute('aria-expanded','false');
+      }
+    });
+ 
   </script>
 </body>
 </html>
