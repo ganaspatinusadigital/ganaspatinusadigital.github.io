@@ -132,7 +132,29 @@
     @media(max-width:650px){.selling-section{padding:78px 0 70px}.selling-heading{display:block;margin-bottom:28px}.selling-side-note{margin-top:25px;min-width:0;padding:12px 0 0;border-left:0;border-top:1px solid #35546c;flex-direction:row;align-items:center;flex-wrap:wrap}.selling-side-mark{font-size:33px}.selling-side-note small{margin-left:auto}.selling-grid{grid-template-columns:1fr;gap:11px}.selling-card{min-height:0;padding:20px}.selling-card h3{font-size:21px;margin-top:18px}.selling-outcome{margin-top:8px}.selling-bottom{padding:22px 19px;display:block}.selling-bottom h3{font-size:21px}.selling-bottom-actions{justify-content:flex-start;margin-top:18px}.selling-bottom-actions .btn{font-size:9px}.selling-disclaimer{font-size:9px}}
     @media(prefers-reduced-motion:reduce){.selling-card{transition:none}}
 
-</style>
+
+    /* Slide 03: landscape brand showcase fills the previously empty left canvas */
+    .hero-layout-brand{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(30px,5vw,76px)}
+    .hero-layout-brand .hero-copy{grid-column:2;grid-row:1}
+    .hero-brand-stage{grid-column:1;grid-row:1;min-height:clamp(390px,43vw,560px);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;isolation:isolate}
+    .brand-stage-glow{position:absolute;width:min(34vw,430px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(18,191,231,.25),rgba(8,127,232,.10) 42%,transparent 72%);filter:blur(8px);z-index:-1}
+    .brand-stage-orbit{position:absolute;border:1px solid rgba(43,211,226,.22);border-radius:50%;pointer-events:none}
+    .brand-stage-orbit-one{width:min(38vw,500px);height:min(38vw,500px);transform:rotate(-18deg)}
+    .brand-stage-orbit-two{width:min(30vw,390px);height:min(30vw,390px);border-color:rgba(184,240,0,.18);transform:rotate(32deg)}
+    .brand-stage-frame{width:clamp(245px,29vw,390px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,rgba(15,43,70,.86),rgba(5,16,35,.38) 68%,transparent 70%);box-shadow:0 0 80px rgba(8,127,232,.13),inset 0 0 50px rgba(22,200,245,.08);animation:brandStageFloat 6s ease-in-out infinite}
+    .brand-stage-frame img{width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 20px 35px rgba(0,0,0,.38)) drop-shadow(0 0 22px rgba(22,200,245,.2))}
+    .brand-stage-caption{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:13px;text-align:center;letter-spacing:.2em;font-size:12px;color:#dcecff;font-weight:800}
+    .brand-stage-caption b{font-size:clamp(16px,2vw,22px);color:#b7f34a;letter-spacing:.24em}
+    .brand-stage-caption small{margin-top:8px;color:#7e9db8;font-size:8px;letter-spacing:.18em}
+    .brand-stage-chip{position:absolute;padding:10px 14px;border:1px solid rgba(73,142,171,.5);border-radius:999px;background:rgba(7,25,46,.8);box-shadow:0 12px 32px #0005;color:#9bc5d9;font-size:9px;letter-spacing:.16em;backdrop-filter:blur(10px)}
+    .brand-stage-chip b{color:#b7f34a;margin-left:5px}
+    .chip-build{top:14%;left:4%}.chip-impact{right:1%;bottom:16%}
+    @keyframes brandStageFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    @media(max-width:900px){.hero-layout-brand{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:24px}.brand-stage-frame{width:clamp(210px,30vw,300px)}}
+    @media(max-width:680px){.hero-layout-brand{grid-template-columns:1fr;gap:0;padding-top:32px;padding-bottom:105px}.hero-layout-brand .hero-copy{grid-column:1;grid-row:2;text-align:center}.hero-layout-brand .hero-copy .eyebrow,.hero-layout-brand .hero-actions,.hero-layout-brand .hero-proof{justify-content:center}.hero-layout-brand .hero-copy h1{font-size:clamp(34px,9vw,52px)}.hero-brand-stage{grid-column:1;grid-row:1;min-height:clamp(230px,62vw,320px)}.brand-stage-frame{width:clamp(175px,48vw,250px)}.brand-stage-orbit-one{width:clamp(220px,62vw,320px);height:clamp(220px,62vw,320px)}.brand-stage-orbit-two{width:clamp(180px,50vw,260px);height:clamp(180px,50vw,260px)}.brand-stage-caption{margin-top:0}.brand-stage-caption small{font-size:7px}.brand-stage-chip{font-size:7px;padding:7px 10px}.chip-build{top:10%;left:2%}.chip-impact{right:0;bottom:10%}.hero-layout-brand .hero-copy>p:not(.hero-proof){margin-inline:auto}.hero-layout-brand .hero-copy .hero-actions{margin-top:20px}}
+    @media(prefers-reduced-motion:reduce){.brand-stage-frame{animation:none}}
+
+  </style>
 </head>
 <body>
   <header class="nav"><div class="container nav-inner">
@@ -169,16 +191,20 @@
           </div></div>
         </article>
         <article class="hero-slide" data-slide="2" aria-hidden="true">
-          <div class="container hero-layout"><div class="hero-copy">
+          <div class="container hero-layout hero-layout-brand"><div class="hero-copy">
             <div class="eyebrow"><img class="hero-brand-logo" src="logo.webp" alt="Logo Ganas Pati Nusa Digital"><span class="eyebrow-dot"></span> WEBSITE · ANDROID APK · DIGITAL PRODUCTS</div>
             <div class="hero-kicker">03 / FROM IDEA TO DIGITAL PRODUCT</div>
             <h1>Punya Ide? Jangan Cuma<br><span class="gradient">Jadi Wacana.</span></h1>
             <p>Mulai dari website profil dan katalog, sampai aplikasi Android sederhana. Pilih fondasi yang tepat sekarang, lalu kembangkan fiturnya seiring kebutuhan usaha.</p>
             <div class="hero-actions"><a class="btn btn-primary" href="projects/nusaweb-apk-studio/">LIHAT LAYANAN WEBSITE & APK ↗</a><a class="btn btn-secondary" href="#produk">LIHAT PRODUK DIGITAL</a></div>
             <div class="hero-proof"><span>✓</span> Website responsif <span>·</span> Opsi WebView APK <span>·</span> Pengembangan bertahap</div>
-          </div><div class="hero-visual visual-products">
-            <div class="product-orbit orbit-a"></div><div class="product-orbit orbit-b"></div><div class="product-tile tile-web"><span>WEB</span><b>W.</b><small>Responsive website</small></div><div class="product-tile tile-app"><span>ANDROID</span><b>▣</b><small>App experience</small></div><div class="product-tile tile-flow"><span>WORKFLOW</span><b>↗</b><small>Digital solutions</small></div><div class="product-center">N<span>+</span></div>
-          </div></div>
+          </div><div class="hero-brand-stage" aria-label="Logo Ganas Pati Nusa Digital">
+            <div class="brand-stage-orbit brand-stage-orbit-one"></div><div class="brand-stage-orbit brand-stage-orbit-two"></div>
+            <div class="brand-stage-glow"></div>
+            <div class="brand-stage-frame"><img src="logo.webp" alt="Logo Ganas Pati Nusa Digital"></div>
+            <div class="brand-stage-caption"><span>GANAS PATI</span><b>NUSA DIGITAL</b><small>BE BOLD · BUILD DIGITAL · MAKE IMPACT</small></div>
+            <div class="brand-stage-chip chip-build">BUILD <b>↗</b></div><div class="brand-stage-chip chip-impact">IDEA <b>→</b> IMPACT</div>
+          </div>
         </article>
         <article class="hero-slide" data-slide="3" aria-hidden="true">
           <div class="container hero-layout"><div class="hero-copy">
