@@ -1,0 +1,19 @@
+{
+  "name": "@nusadigital/license-manager-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter backend API for NusaDigital License Manager",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}
