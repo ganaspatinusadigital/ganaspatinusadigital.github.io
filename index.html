@@ -154,7 +154,69 @@
     @media(max-width:680px){.hero-layout-brand{grid-template-columns:1fr;gap:0;padding-top:32px;padding-bottom:105px}.hero-layout-brand .hero-copy{grid-column:1;grid-row:2;text-align:center}.hero-layout-brand .hero-copy .eyebrow,.hero-layout-brand .hero-actions,.hero-layout-brand .hero-proof{justify-content:center}.hero-layout-brand .hero-copy h1{font-size:clamp(34px,9vw,52px)}.hero-brand-stage{grid-column:1;grid-row:1;min-height:clamp(230px,62vw,320px)}.brand-stage-frame{width:clamp(175px,48vw,250px)}.brand-stage-orbit-one{width:clamp(220px,62vw,320px);height:clamp(220px,62vw,320px)}.brand-stage-orbit-two{width:clamp(180px,50vw,260px);height:clamp(180px,50vw,260px)}.brand-stage-caption{margin-top:0}.brand-stage-caption small{font-size:7px}.brand-stage-chip{font-size:7px;padding:7px 10px}.chip-build{top:10%;left:2%}.chip-impact{right:0;bottom:10%}.hero-layout-brand .hero-copy>p:not(.hero-proof){margin-inline:auto}.hero-layout-brand .hero-copy .hero-actions{margin-top:20px}}
     @media(prefers-reduced-motion:reduce){.brand-stage-frame{animation:none}}
 
-  </style>
+  
+    /* HERO COMPACT PASS — prevent headline/visual clipping on desktop and mobile */
+    .hero-carousel{height:clamp(610px,calc(100svh - 92px),720px)!important;min-height:610px!important;max-height:720px!important;overflow:hidden}
+    .hero-slides,.hero-slide{height:100%;min-height:0}
+    .hero-slide{align-items:center}
+    .hero-layout{width:min(1320px,92%);margin-inline:auto;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,3.2vw,52px);padding-top:34px;padding-bottom:92px}
+    .hero-copy{max-width:620px;min-width:0}
+    .hero-kicker{margin:16px 0 8px;font-size:9px}
+    .hero-copy h1{font-size:clamp(38px,4.15vw,62px);line-height:.99;letter-spacing:-.06em;margin:0 0 14px;max-width:640px;overflow-wrap:normal}
+    .hero-copy>p:not(.hero-proof){font-size:clamp(13px,1.05vw,16px);line-height:1.55;max-width:540px}
+    .hero-copy .hero-actions{gap:9px;margin-top:19px}
+    .hero-copy .hero-actions .btn{padding:13px 16px;font-size:10px}
+    .hero-copy .hero-proof{margin-top:15px!important;gap:7px;font-size:9px!important}
+    .hero-visual{min-height:350px;max-height:450px}
+    .trust-card{width:min(330px,88%);padding:23px}
+    .trust-card h3{font-size:34px;margin-bottom:17px}
+    .trust-symbol{font-size:44px;margin:14px 0 3px}
+    .trust-list{gap:9px}
+    .product-tile{width:clamp(112px,10vw,145px);height:clamp(112px,10vw,145px)}
+    .start-panel{width:min(340px,88%);padding:24px}
+    .start-panel h3{font-size:34px}
+    .hero-controls{bottom:28px}
+    .hero-carousel .scroll-note{bottom:34px}
+    /* Brand showcase slide uses a balanced two-column composition too */
+    .hero-layout-brand{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,46px)}
+    .hero-layout-brand .hero-copy{grid-column:2;grid-row:1}
+    .hero-brand-stage{grid-column:1;grid-row:1;min-height:390px;max-height:440px}
+    .brand-stage-frame{width:clamp(210px,23vw,310px)}
+    .brand-stage-orbit-one{width:clamp(270px,29vw,390px);height:clamp(270px,29vw,390px)}
+    .brand-stage-orbit-two{width:clamp(220px,24vw,320px);height:clamp(220px,24vw,320px)}
+    @media(max-width:900px){
+      .hero-carousel{height:auto!important;min-height:0!important;max-height:none!important}
+      .hero-slides{height:auto}
+      .hero-slide{position:relative;display:none;min-height:0;height:auto;padding:0}
+      .hero-slide.active{display:flex}
+      .hero-layout,.hero-layout-brand{width:min(720px,90%);grid-template-columns:1fr;gap:12px;padding:92px 0 105px}
+      .hero-copy,.hero-layout-brand .hero-copy{grid-column:1;grid-row:2;max-width:100%;text-align:center}
+      .hero-copy .eyebrow,.hero-copy .hero-actions,.hero-copy .hero-proof{justify-content:center}
+      .hero-copy h1{font-size:clamp(38px,7vw,56px);line-height:1.02;margin-bottom:12px}
+      .hero-copy>p:not(.hero-proof){margin-inline:auto;font-size:14px}
+      .hero-visual{grid-column:1;grid-row:1;min-height:250px;max-height:280px}
+      .hero-layout-brand .hero-brand-stage{grid-column:1;grid-row:1;min-height:230px;max-height:270px}
+      .brand-stage-frame{width:190px}
+      .brand-stage-orbit-one{width:240px;height:240px}.brand-stage-orbit-two{width:200px;height:200px}
+      .hero-controls{bottom:20px}
+      .hero-carousel .scroll-note{display:none}
+    }
+    @media(max-width:520px){
+      .hero-layout,.hero-layout-brand{width:90%;padding:76px 0 94px;gap:8px}
+      .hero-copy h1{font-size:clamp(34px,9vw,46px);line-height:1.02}
+      .hero-copy>p:not(.hero-proof){font-size:13px;line-height:1.5}
+      .hero-copy .hero-actions{margin-top:15px}
+      .hero-copy .hero-actions .btn{font-size:9px;padding:12px 12px}
+      .hero-copy .hero-proof{font-size:8px!important;margin-top:11px!important}
+      .hero-visual{min-height:210px;max-height:230px}
+      .hero-layout-brand .hero-brand-stage{min-height:205px;max-height:220px}
+      .brand-stage-frame{width:165px}
+      .brand-stage-orbit-one{width:205px;height:205px}.brand-stage-orbit-two{width:170px;height:170px}
+      .brand-stage-caption{font-size:9px}.brand-stage-caption b{font-size:14px}
+      .hero-controls{bottom:15px}
+    }
+
+</style>
 </head>
 <body>
   <header class="nav"><div class="container nav-inner">
